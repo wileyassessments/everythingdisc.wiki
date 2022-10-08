@@ -1,0 +1,3 @@
+![Want to optimize your workforce performance? Know how DiSC can make an impact](https://ik.imagekit.io/byld/Wiley/Want_to_optimize_your_workforce_performance-_Know_how_DiSC_can_make_an_impact_TFrTh29us.jpg?ik-sdk-version=javascript-1.4.3&updatedAt=1665238257068)
+
+Do you know DiSC profile can play a constructive role in improving your business fortunes? To know more about DiSC assessment, please visit [Everything DiSC®](https://byldgroup.com/everythingdisc/)
