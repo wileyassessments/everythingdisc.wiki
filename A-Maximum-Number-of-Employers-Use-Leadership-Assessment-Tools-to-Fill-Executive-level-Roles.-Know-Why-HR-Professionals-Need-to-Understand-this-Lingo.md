@@ -1,0 +1,3 @@
+![A Maximum Number of Employers Use Leadership Assessment Tools to Fill Executive-level Roles. Know Why HR Professionals Need to Understand this Lingo](https://ik.imagekit.io/byld/Wiley/A_Maximum_Number_of_Employers_Use_Leadership_Assessment_Tools_vj2U0stc0.jpg?ik-sdk-version=javascript-1.4.3&updatedAt=1667211172998)
+
+You must understand your employees to stay ahead of the game. To know more, please visit [Everything DiSC®](https://byldgroup.com/everythingdisc/)
