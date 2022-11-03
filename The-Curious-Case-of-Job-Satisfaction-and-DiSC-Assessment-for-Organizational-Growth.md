@@ -1,0 +1,3 @@
+![The Curious Case of Job Satisfaction and DiSC Assessment for Organizational Growth](https://ik.imagekit.io/byld/Wiley/The_Curious_Case_of_Job_Satisfaction_and_DiSC_Assessment_for_Organizational_Growth_8qq-Mz1ir.jpg?ik-sdk-version=javascript-1.4.3&updatedAt=1667457609681)
+
+Do you know great organizations can predict successful employees with [DiSC personality assessment](https://www.linkedin.com/pulse/curious-case-job-satisfaction-disc-)?
