@@ -1,0 +1,1 @@
+Do you know businesses are slowly incorporating “[hybrid work culture](https://www.linkedin.com/pulse/want-build-high-performing-teams-explore-)” as the new normal for higher employee productivity and team development? Explore this blog to eliminate the issues affecting the development of hybrid work culture.
