@@ -1,0 +1,3 @@
+![DiSC Assessment](https://ik.imagekit.io/byld/ED_Off-Page/Understanding_Personality_with_DiSC_Assessment_A_Comprehensive_Guide_A5LdFjznL.jpg?updatedAt=1683987933171)
+
+The [DiSC Assessment](https://byldgroup.com/everythingdisc) is a tool used to understand personality types and communication styles in the workplace. This comprehensive guide provides an in-depth look at the assessment and its application, helping individuals and teams better understand themselves and their colleagues for more effective collaboration and communication.
