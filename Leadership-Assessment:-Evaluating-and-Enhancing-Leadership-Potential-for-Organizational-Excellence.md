@@ -1,0 +1,3 @@
+![Leadership Assessment](https://ik.imagekit.io/byld/ED_Off-Page/Leadership_Assessment_Evaluating_and_Enhancing_Leadership_Potential_for_Organizational_Excellence_Yt7aIgu9N.jpg?updatedAt=1684944398904)
+
+BYLD Group specializes in [Leadership Assessment](https://byldgroup.com/everythingdisc), providing organizations with expert evaluations of their leaders' skills and capabilities. Our assessments delve into areas like communication, adaptability, and team management, offering valuable insights for leadership development and growth.
